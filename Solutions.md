@@ -36,6 +36,17 @@ This is a similar request to Exercise 3, but with a different rule. You modify A
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/f4eb5e8a3abb189510b388a37ee37bbda24660aa
 
 ## Exercise 5
+For this exercise you will need to do a POST to https://api.demdex.com/v1/signals/derived/ 
+```
+{
+    "sourceKey", "blogPostId",
+    "sourceValue", <blogPostId>,
+    "targetKey", "author",
+    "targetValue", <author email>
+}
+```
+This requests needs to be in Application.newPost(). 
+
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/9dc3d5f543f690b4601ba69b16e12bd96da8be83
 
 ## Exercise 6

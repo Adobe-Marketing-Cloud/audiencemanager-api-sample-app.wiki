@@ -6,6 +6,19 @@ Use exercise-1-get-token.sh (in master branch)
 Use exercise-2-datasource-folders.sh (in master branch)
 
 ## Exercise 3
+To create a trait you need to do a POST to https://api.demdex.com/v1/traits/ with the following JSON:
+```
+{
+    "name" : "Read <Blog Postname>",
+    "integrationCode" : "blogPostId-<id>",
+    "dataSourceId" : <id of data created in exercise 2>,
+    "folderId" : <id of the blog post reader folder created in exercise 2>,
+    "traitType" : "RULE_BASED_TRAIT", 
+    "traitRule" : "blogPostId==<id>"
+}
+
+```
+
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/9caa5ef09152351efba616d50c56d885caba2ea7
 
 ## Exercise 4

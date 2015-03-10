@@ -11,17 +11,28 @@ To create a trait you need to do a POST to https://api.demdex.com/v1/traits/ wit
 {
     "name" : "Read <Blog Postname>",
     "integrationCode" : "blogPostId-<id>",
-    "dataSourceId" : <id of data created in exercise 2>,
+    "dataSourceId" : <id of datasource created in exercise 2>,
     "folderId" : <id of the blog post reader folder created in exercise 2>,
     "traitType" : "RULE_BASED_TRAIT", 
     "traitRule" : "blogPostId==<id>"
 }
-
 ```
+You need to modify Application.newPost() to make these requests.
 
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/9caa5ef09152351efba616d50c56d885caba2ea7
 
 ## Exercise 4
+This is a similar request to Exercise 3, but with a different rule. You modify Application.getTags(). 
+```
+{
+    "name" : "Tag <tag-label>",
+    "integrationCode" : "tag-<tag-label",
+    "dataSourceId" : <id of datasource created in exercise 2>,
+    "folderId" : <id of the blog post tag folder created in exercise 2>,
+    "traitType" : "RULE_BASED_TRAIT", 
+    "traitRule" : "tag==<tag-label>"
+}
+```
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/f4eb5e8a3abb189510b388a37ee37bbda24660aa
 
 ## Exercise 5

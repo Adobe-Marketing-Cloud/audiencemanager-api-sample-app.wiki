@@ -6,4 +6,13 @@ Use exercise-1-get-token.sh (in master branch)
 Use exercise-2-datasource-folders.sh (in master branch)
 
 ## Exercise 3
-See 9caa5ef09152351efba616d50c56d885caba2ea7
+See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/9caa5ef09152351efba616d50c56d885caba2ea7
+
+## Exercise 4
+See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/f4eb5e8a3abb189510b388a37ee37bbda24660aa
+
+## Exercise 5
+See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/9dc3d5f543f690b4601ba69b16e12bd96da8be83
+
+## Exercise 6
+See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/0553e770f3cf2fb39f85fc3b771cf09c65e4ff52

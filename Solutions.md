@@ -16,3 +16,9 @@ See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/comm
 
 ## Exercise 6
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/0553e770f3cf2fb39f85fc3b771cf09c65e4ff52
+
+## Exercise 7
+See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/dedde4eb495aedead2b271480d92213eea0a070b
+
+## Exercise 8
+See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/bcac3dab98c35ee042d8d0d8c70df68748dbd5fc

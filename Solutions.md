@@ -19,6 +19,17 @@ with these headers: `Authorization: Bearer <access_token>`, `Accept: application
 }
 ```
 
+
+To create the trait folder you'll `POST https://api.demdex.com/v1/folders/traits/`
+with these headers: `Authorization: Bearer <access_token>`, `Accept: application/json`, and `Content-Type: application/json`. The request body is: 
+
+```
+{
+    "name":"Blog Post Reader",
+    "parentFolderId":0
+}
+```
+
 Use exercise-2-datasource-folders.sh (in master branch)
 
 ## Exercise 3

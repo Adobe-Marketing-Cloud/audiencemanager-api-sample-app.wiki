@@ -77,6 +77,21 @@ This requests needs to be in `Application.newPost()`.
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/9dc3d5f543f690b4601ba69b16e12bd96da8be83
 
 ## Exercise 6
+For this exercise you'll modify `Application.newPost()` again to create segments. There are three different requests you'll make. The POST requests will have the headers: `Authorization: Bearer <access_token>`, `Accept: application/json`, and `Content-Type: application/json`. You do not need need to specify Content-Type for GET. 
+
+First to see if the segment exists `GET https://api.demdex.com/v1/segments/ic:industry-<industryId>`. If the status code that comes back is `404`, the segment doesn't exist and you should create it. 
+
+To create the segment, you'll make a `POST https://api.demdex.com/v1/segments/` with the request body:
+```
+{
+    "integrationCode" : "industry-<industryId>",
+    "folderId" : 0,
+    "name" : "Industry <industry label>",
+    "dataSourceId" : <dataSource from exercise 2>",
+    "segmentRule" : "<created trait id>T"
+}
+```
+ 
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/0553e770f3cf2fb39f85fc3b771cf09c65e4ff52
 
 ## Exercise 7

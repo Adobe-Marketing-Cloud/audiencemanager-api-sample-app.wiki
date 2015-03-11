@@ -1,5 +1,6 @@
 # Solutions:
 ## Exercise 1
+Make a request to POST https://api.demdex.com/oauth/token. The request header should include {{Authorization: Basic BASE_64_ENCODED(<clientId>:<clientSecret>)}}. The content type you are sending is "application/x-www-form-urlencoded" and the content you'll accept is "application/json". The request body you are sending is "grant_type=password&username=<username>&password=<password>"
 Use exercise-1-get-token.sh (in master branch)
 
 ## Exercise 2

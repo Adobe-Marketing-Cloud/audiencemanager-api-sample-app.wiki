@@ -8,6 +8,9 @@ The content type you are sending is "application/x-www-form-urlencoded" so you s
 Use exercise-1-get-token.sh (in master branch)
 
 ## Exercise 2
+To create the data source you'll `POST https://api.demdex.com/v1/datasources/`
+with these headers: `Authorization: Bearer $access_token`, `Accept: application/json`, and `Content-Type: application/json`. The request body is: `{"name":"blog","uniqueTraitIntegrationCodes":false,"uniqueSegmentIntegrationCodes":false}`.
+
 Use exercise-2-datasource-folders.sh (in master branch)
 
 ## Exercise 3

@@ -44,7 +44,8 @@ To create a trait you need to do a `POST https://api.demdex.com/v1/traits/` with
     "traitRule" : "blogPostId==<id>"
 }
 ```
-You need to modify `Application.newPost()` to make these requests.
+
+You need to modify `Application.newPost()` to make these requests. You can use `Application.audienceManagerWS(String the_part_of_the_url_after_/v1/)`. This helper method sets the content type, accept type, and authorization headers (based on the access token) for the request. 
 
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/9caa5ef09152351efba616d50c56d885caba2ea7
 

@@ -91,7 +91,19 @@ To create the segment, you'll make a `POST https://api.demdex.com/v1/segments/` 
     "segmentRule" : "<created trait id>T"
 }
 ```
- 
+
+If the segment does exist, you'll update the segment with a `PUT https://api.demdex.com/v1/segments/ic:industry-<industryId>`:
+
+```
+{
+    "integrationCode" : "industry-<industryId>",
+    "folderId" : 0,
+    "name" : "Industry <industry label>",
+    "dataSourceId" : <dataSource from exercise 2>",
+    "segmentRule" : "<previous segment rule> OR <created trait id>T"
+}
+```
+
 See https://github.com/Adobe-Marketing-Cloud/audiencemanager-api-sample-app/commit/0553e770f3cf2fb39f85fc3b771cf09c65e4ff52
 
 ## Exercise 7
